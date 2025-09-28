@@ -1,0 +1,33 @@
+🔹 Tools & Skills Used
+
+Power BI → for data modeling & dashboard building
+
+SQL →  querying & managing the dataset
+
+Data Visualization → charts, maps, KPIs
+
+Analytical Thinking → extracting meaningful insights
+
+🔹 Key Features of the Dashboard
+
+Sales by country & region (Map visualization)
+
+Monthly profit trends (Line chart)
+
+Top products contributing to revenue (Bar chart)
+
+KPI cards showing Total Sales, Total Profit, and Profit Margin
+
+🔹 Business Insights (Examples)
+
+The majority of sales come from a few top-performing countries.
+
+Product X contributes to 20% of total revenue.
+
+Profits show a seasonal trend, peaking in Q4.
+
+🔹 Before vs After
+
+Before: Raw data stored in tables, hard to analyze quickly.
+
+After: An interactive Power BI dashboard providing instant visibility into sales and profit performance.
